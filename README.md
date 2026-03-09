@@ -152,8 +152,8 @@ Sucesso
 "message": "User created successfully",
 "data": {
 "id": 1,
-"name": "João",
-"email": "joao@email.com"
+"name": "CJ",
+"email": "carljohson@email.com"
 }
 }
 Erro
@@ -177,3 +177,4 @@ regras de negócio fora do controller
 tratamento centralizado de erros respostas padronizadas
 
 Projeto desenvolvido para fins acadêmicos na disciplina de Arquitetura de Software / APIs REST.
+
